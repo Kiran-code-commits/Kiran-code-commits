@@ -1,16 +1,13 @@
-## Hi there 👋
+## Hi, I'm Kiran
 
-<!--
-**Kiran-code-commits/Kiran-code-commits** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Mathematician turned NLP researcher at FAST-NUCES, Lahore.
+I work on NLP for low-resource languages, especially Urdu, with a focus on
+tourism applications for Gilgit-Baltistan.
 
-Here are some ideas to get you started:
+### Selected projects
+- [AskAgent](https://github.com/Kiran-code-commits/AskAgent): agentic RAG assistant for Pakistani citizen services
+- [DDPM, ViT and Swin](https://github.com/Kiran-code-commits/ddpm-vit-swin): diffusion from scratch and vision transformer comparison
+- [AE and VAE](https://github.com/Kiran-code-commits/vae-autoencoder-mnist): autoencoders on MNIST
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+### Tools
+Python, PyTorch, Jupyter
